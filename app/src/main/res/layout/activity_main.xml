@@ -1,60 +1,111 @@
-<?xml version="1.0" encoding="utf-8"?>
-
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:background="#F3F4F6">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:padding="16dp"
-        android:orientation="vertical">
+        android:orientation="vertical"
+        android:padding="20dp">
 
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add Complaint"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#111827"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Name -->
         <EditText
             android:id="@+id/etName"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Student Name"/>
+            android:layout_height="55dp"
+            android:hint="Student Name"
+            android:textColor="#111827"
+            android:textColorHint="#6B7280"
+            android:background="@android:drawable/edit_text"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"/>
 
+        <!-- Roll -->
         <EditText
             android:id="@+id/etRoll"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Roll Number"/>
+            android:layout_height="55dp"
+            android:hint="Roll Number"
+            android:textColor="#111827"
+            android:textColorHint="#6B7280"
+            android:background="@android:drawable/edit_text"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"/>
 
+        <!-- Title -->
         <EditText
             android:id="@+id/etTitle"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Complaint Title"/>
+            android:layout_height="55dp"
+            android:hint="Complaint Title"
+            android:textColor="#111827"
+            android:textColorHint="#6B7280"
+            android:background="@android:drawable/edit_text"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"/>
 
+        <!-- Category -->
         <Spinner
             android:id="@+id/spinnerCategory"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            android:layout_height="55dp"
 
+            android:textColorHint="#6B7280"
+            android:textColor="#111827"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Priority -->
         <Spinner
             android:id="@+id/spinnerPriority"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            android:layout_height="55dp"
+            android:layout_marginBottom="12dp"
+            android:textColorHint="#6B7280"
 
+            android:textColor="#111827"/>
+
+        <!-- Description -->
         <EditText
             android:id="@+id/etDescription"
             android:layout_width="match_parent"
             android:layout_height="120dp"
+            android:hint="Complaint Description"
+            android:textColor="#111827"
+            android:textColorHint="#6B7280"
             android:gravity="top"
-            android:hint="Complaint Description"/>
+            android:background="@android:drawable/edit_text"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"/>
 
+        <!-- Submit Button -->
         <Button
             android:id="@+id/btnSubmit"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Submit Complaint"/>
+            android:layout_height="55dp"
+            android:text="Submit Complaint"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#2563EB"/>
 
+        <!-- View Button -->
         <Button
             android:id="@+id/btnViewComplaints"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="View Complaints"/>
+            android:layout_height="55dp"
+            android:text="View Complaints"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#10B981"/>
+
     </LinearLayout>
 </ScrollView>
